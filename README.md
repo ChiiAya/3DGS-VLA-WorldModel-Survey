@@ -24,7 +24,7 @@ flowchart LR
 
 - **[Taxonomy Overview](#%EF%B8%8F-taxonomy-of-3dgs-for-vla--world-models)**
 - **[Paper List (By Year)](#-3dgs-vla--world-model-paper-list)**
-  <br>&nbsp;&nbsp;&nbsp;&nbsp;[2025](#2025) | [2024](#2024) | [2023](#2023)
+  <br>&nbsp;&nbsp;&nbsp;&nbsp;[2026](#2026) | [2025](#2025) | [2024](#2024) | [2023](#2023)
 - **[Performance Comparison](#-3dgs-vla--world-model-performance-comparison)**
   <br>&nbsp;&nbsp;&nbsp;&nbsp;[Waymo-NOTR Dynamic Scenes](#performance-comparisons-on-waymo-notr-dynamic-urban-scenes) | [RealEstate10K & ACID Feed-Forward](#performance-comparisons-on-realestate10k-and-acid-feed-forward-3dgs) | [LERF Open-Vocabulary 3D](#performance-comparisons-on-lerf-open-vocabulary-3d-understanding) | [RLBench Multi-Task Manipulation](#performance-comparisons-on-rlbench-multi-task-manipulation)
 - **[Citations](#citations)** | **[Contributing](#contributing)**
@@ -33,6 +33,7 @@ flowchart LR
 
 - ✅ **2026-11-18**: Initial baseline release covering **2023–2024** foundational papers (28 papers) with machine-validated `data/catalog.json`, provenance documentation in `data/SOURCES.md`, and deterministic README table rendering via `scripts/sync_catalog.py`.
 - ✅ **2026-11-18 (update)**: Added **2025** coverage (14 papers) on 3DGS-empowered VLA & manipulation, Gaussian world models, and feed-forward 3D reconstruction / visual geometry.
+- ✅ **2026-12-01**: Added **2026** coverage (5 papers) on the 3DGS/world-model × VLA robustness intersection: viewpoint-canonicalization, view augmentation, persistent world-state memory, semantic-3DGS grounding under clutter, and relational 3D alignment.
 
 ## 🗂️ Taxonomy of 3DGS for VLA & World Models
 
@@ -43,8 +44,18 @@ flowchart LR
 | **3. Language-Grounded & Semantic 3DGS** | Open-vocabulary 3D language fields, point-level grounding, 3D occupancy | LangSplat, LEGaussians, Feature 3DGS, Gaussian Grouping, OpenGaussian, GaussianFormer, LERF, LangSplatV2 (2025) |
 | **4. Generalizable, Feed-Forward & Generative 3DGS** | Sparse-view feed-forward 3DGS, dynamic 3D/4DGS foundations | MVSplat, pixelSplat, latentSplat, LGM, 3DGS, Deformable 3DGS, Dynamic 3DGS, 4DGS, VGGT (2025), π³ (2025), DepthSplat (2025), AnySplat (2025), FastVGGT (2025) |
 | **5. Surveys & Taxonomies** | Comprehensive reviews across 3DGS in robotics | 3DGS in Robotics (2024) |
+| **6. 3D-Grounded Robustness & Memory** | Viewpoint / occlusion / embodiment perturbations, persistent world-state memory, geometry-grounded augmentation and evaluation | GS-VLA (2026), InfiNoVA (2026), AtlasVLA (2026), Semantic-3DGS Grounding (2026), Relational Spatial Alignment (2026) |
 
 ## 📖 3DGS-VLA & World Model Paper List
+
+### 2026
+| Paper | Venue | Link | Code |
+|-------|--------|------|------|
+| Relational Spatial Alignment for Vision-Language-Action Models<br><sub>Chaoran Zhu, Hengyi Wang, Chenglin Cui, Yazhe Wan, Taein Kwon, Changjae Oh</sub> | arXiv 2026 | [Paper](https://arxiv.org/abs/2610.24705) |   |
+| InfiNoVA: Infinite Novel View Augmentation for Viewpoint Invariant Robot Policies<br><sub>Sai Puneeth Reddy Gottam, Elmar Rueckert, Vedant Dave</sub> | arXiv 2026 | [Paper](https://arxiv.org/abs/2609.27734) |   |
+| GS-VLA: Plug-and-Play Viewpoint Canonicalization for Frozen VLA Policies via Gaussian Splatting<br><sub>Yechan Park, HyunJin Kim</sub> | arXiv 2026 | [Paper](https://arxiv.org/abs/2608.19066) |   |
+| Embodied Multimodal Grounding for Open-Vocabulary Mobile Manipulation via Semantic 3D Gaussian Splatting<br><sub>Huosen Ou, Dongni Song, Yuncong Wang, Tao Zhou, Yiding Ji</sub> | ACM MM 2026 | [Paper](https://arxiv.org/abs/2608.10756) | [Code](https://github.com/taozh2017/AM2ES) |
+| AtlasVLA: Persistent World-Ego State Modeling for Vision-Language-Action Models<br><sub>Guiyu Zhao, Longteng Guo, Yanghong Mei, Zilin Zhu, Yu Zhang, Bin Cao, Mingming Yu, Xingjian He, Jie Jiang, Jing Liu</sub> | arXiv 2026 | [Paper](https://arxiv.org/abs/2608.06729) |   |
 
 ### 2025
 | Paper | Venue | Link | Code |
