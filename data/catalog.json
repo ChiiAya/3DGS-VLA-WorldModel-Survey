@@ -2,8 +2,48 @@
   "schemaVersion": 1,
   "updated": "2026-11-18",
   "repository": "https://github.com/user/3DGS-VLA-WorldModel-Survey",
-  "paperCount": 42,
+  "paperCount": 47,
   "papers": [
+    {
+      "title": "Relational Spatial Alignment for Vision-Language-Action Models",
+      "authors": "Chaoran Zhu, Hengyi Wang, Chenglin Cui, Yazhe Wan, Taein Kwon, Changjae Oh",
+      "venue": "arXiv 2026",
+      "year": 2026,
+      "paper": "https://arxiv.org/abs/2610.24705",
+      "code": ""
+    },
+    {
+      "title": "InfiNoVA: Infinite Novel View Augmentation for Viewpoint Invariant Robot Policies",
+      "authors": "Sai Puneeth Reddy Gottam, Elmar Rueckert, Vedant Dave",
+      "venue": "arXiv 2026",
+      "year": 2026,
+      "paper": "https://arxiv.org/abs/2609.27734",
+      "code": ""
+    },
+    {
+      "title": "GS-VLA: Plug-and-Play Viewpoint Canonicalization for Frozen VLA Policies via Gaussian Splatting",
+      "authors": "Yechan Park, HyunJin Kim",
+      "venue": "arXiv 2026",
+      "year": 2026,
+      "paper": "https://arxiv.org/abs/2608.19066",
+      "code": ""
+    },
+    {
+      "title": "Embodied Multimodal Grounding for Open-Vocabulary Mobile Manipulation via Semantic 3D Gaussian Splatting",
+      "authors": "Huosen Ou, Dongni Song, Yuncong Wang, Tao Zhou, Yiding Ji",
+      "venue": "ACM MM 2026",
+      "year": 2026,
+      "paper": "https://arxiv.org/abs/2608.10756",
+      "code": "https://github.com/taozh2017/AM2ES"
+    },
+    {
+      "title": "AtlasVLA: Persistent World-Ego State Modeling for Vision-Language-Action Models",
+      "authors": "Guiyu Zhao, Longteng Guo, Yanghong Mei, Zilin Zhu, Yu Zhang, Bin Cao, Mingming Yu, Xingjian He, Jie Jiang, Jing Liu",
+      "venue": "arXiv 2026",
+      "year": 2026,
+      "paper": "https://arxiv.org/abs/2608.06729",
+      "code": ""
+    },
     {
       "title": "VLA-AN: An Efficient and Onboard Vision-Language-Action Framework for Aerial Navigation in Complex Environments",
       "authors": "Yuze Wu, Mo Zhu, Xingxing Li, Yuheng Du, Yuxin Fan, Wenjun Li, Zhichao Han, Xin Zhou, Fei Gao",
@@ -825,6 +865,10 @@
     {
       "date": "2026-11-18",
       "summary": "Added 2025 coverage: 14 curated papers spanning 3DGS-empowered VLA and manipulation, Gaussian world models, and feed-forward 3D reconstruction / visual geometry."
+    },
+    {
+      "date": "2026-12-01",
+      "summary": "Added 2026 coverage: 5 papers at the 3DGS/world-model x VLA-robustness intersection (viewpoint canonicalization, view augmentation, persistent world-state memory, semantic-3DGS grounding, relational 3D alignment)."
     }
   ]
 }
